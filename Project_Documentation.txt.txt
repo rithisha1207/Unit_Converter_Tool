@@ -1,0 +1,38 @@
+# PROJECT DOCUMENTATION
+
+## Project Title
+Unit Converter Tool Using Python
+
+## Domain
+Python Programming
+
+## 1. Introduction
+The Unit Converter Tool is a simple Python application used to convert different units such as length, weight, and temperature.
+
+## 2. Objective
+- To perform unit conversions easily.
+- To understand Python functions and conditional statements.
+- To develop a simple menu-driven application.
+
+## 3. Technologies Used
+- Programming Language: Python
+- Software: Visual Studio Code
+
+## 4. Features
+- Meter to Kilometer conversion.
+- Kilometer to Meter conversion.
+- Kilogram to Gram conversion.
+- Gram to Kilogram conversion.
+- Celsius to Fahrenheit conversion.
+- Fahrenheit to Celsius conversion.
+
+## 5. Working
+The program displays a menu with different conversion options. The user selects an option and enters a value. The program calculates and displays the converted result.
+
+## 6. Conclusion
+The Unit Converter Tool successfully performs length, weight, and temperature conversions using Python. This project helped me understand basic Python programming concepts.
+
+## 7. Project Developed By
+Name: [Your Name]
+Internship Domain: Python Programming
+Organization: CODTECH IT Solutions
